@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mortgage Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main">
+  <div class="main-sec">
+
+    <!-- LEFT SIDE -->
+    <div class="form-side">
+
+      <div class="form-header">
+        <h1>Mortgage Calculator</h1>
+        <a href="#">Clear All</a>
+      </div>
+
+      <!-- Mortgage Amount -->
+      <label class="label-style">Mortgage Amount</label>
+      <div class="input-group">
+        <span>£</span>
+        <input type="number" placeholder="300000">
+      </div>
+
+      <div class="row">
+        <!-- Term -->
+        <div style="flex:1;">
+          <label class="label-style">Mortgage Term</label>
+          <div class="input-group">
+            <input type="number" placeholder="25">
+            <span>years</span>
+          </div>
+        </div>
+
+        <!-- Interest -->
+        <div style="flex:1;">
+          <label class="label-style">Interest Rate</label>
+          <div class="input-group">
+            <input type="number" placeholder="5">
+            <span>%</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mortgage Type -->
+      <label class="label-style">Mortgage Type</label>
+
+      <div class="radio-box">
+        <label>
+          <input type="radio" name="type">
+          Repayment
+        </label>
+      </div>
+
+      <div class="radio-box">
+        <label>
+          <input type="radio" name="type">
+          Interest Only
+        </label>
+      </div>
+
+      <!-- Button -->
+      <button class="btn">Calculate Repayments</button>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="form-right">
+      <img src="Results.svg" alt="Result">
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
